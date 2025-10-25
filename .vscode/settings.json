@@ -1,0 +1,8 @@
+{
+    // This setting tells the Java extension where to find external libraries (JARs).
+    // The path is relative to the workspace root (ZodiacApp/).
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar" 
+        // "**/*.jar" means "find all JAR files in the 'lib' directory and its subdirectories."
+    ]
+}

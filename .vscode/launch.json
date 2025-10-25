@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ZodiacGui",
+            "request": "launch",
+            "mainClass": "src.ZodiacGui",
+            "projectName": "zCalc_71daf850"
+        },
+        {
+            "type": "java",
+            "name": "Launch ZodiacGui",
+            "request": "launch",
+            "mainClass": "ZodiacGui",
+            "projectName": "ZodiacApp",
+            "vmArgs": "--module-path lib --add-modules java.sql"
+        }
+    ]
+}
